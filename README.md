@@ -7,6 +7,10 @@ A read-only code viewer for Android 8.0 and newer.
 2. Wait for Gradle sync (it downloads Gradle, the Android plugin and SDK 35 if needed).
 3. Press **Run**, or **Build > Build APK(s)**.
 
+## Prebuilt
+1. Download and copy the codecubix.apk to your anfroid phone
+2. Install the codecubix.apk
+
 ## Use
 - **Open folder** picks a project folder. Android 11+ does not allow picking the storage root or the
   Download folder itself, so choose a subfolder.
