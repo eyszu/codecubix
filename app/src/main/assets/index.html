@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src file:; style-src file: 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>CodeCubix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="btnMenu" aria-label="Show or hide files">☰</button>
+  <div id="title">CodeCubix</div>
+  <button id="btnSmaller" aria-label="Smaller font">A−</button>
+  <button id="btnBigger" aria-label="Bigger font">A+</button>
+  <button id="btnWrap" aria-label="Word wrap">↵</button>
+  <button id="btnRotate" aria-label="Landscape">⟳</button>
+  <button id="btnTheme" aria-label="Theme">◐</button>
+</header>
+
+<div id="themeMenu" hidden>
+  <button data-set="dark">Dark</button>
+  <button data-set="light">Light</button>
+  <button data-set="dusk">Dusk</button>
+</div>
+
+<main>
+  <aside id="sidebar">
+    <div class="side-head">
+      <span id="folderName">EXPLORER</span>
+      <button id="btnRefresh" aria-label="Refresh">↻</button>
+      <button id="btnOpen">Open folder</button>
+    </div>
+    <div id="tree"></div>
+  </aside>
+  <div id="shade"></div>
+  <section id="editor">
+    <nav id="tabs"></nav>
+    <div id="viewer"></div>
+  </section>
+</main>
+<div id="toast" hidden></div>
+
+<script src="highlight.min.js"></script>
+<script src="hl-dart.js"></script>
+<script src="hl-dockerfile.js"></script>
+<script src="hl-powershell.js"></script>
+<script src="hl-gradle.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
