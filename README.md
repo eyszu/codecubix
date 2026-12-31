@@ -1,3 +1,5 @@
+<img width="345" height="362" alt="cc" src="https://github.com/user-attachments/assets/fd40536d-bab8-43e3-a696-b4289aa19be7" />
+
 # CodeCubix
 
 A read-only code viewer for Android 8.0 and newer.
